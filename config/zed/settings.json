@@ -1,0 +1,17 @@
+{
+  "ui_font_family": "Inter",
+  "terminal": {
+    "font_family": "SF Mono"
+  },
+  "icon_theme": {
+    "mode": "light",
+    "light": "Zed (Default)",
+    "dark": "Zed (Default)"
+  },
+  "theme": {
+    "mode": "dark",
+    "light": "One Light",
+    "dark": "Omazed"
+  },
+  "buffer_font_family": "SF Mono"
+}

@@ -1,0 +1,9 @@
+/snapshot/
+/.previous.*/
+/.snapshot.*/
+/.snapshot.lock
+
+
+/.install-private.sh
+/.capture-private.sh
+/.private-recovery.md
