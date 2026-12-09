@@ -1,4 +1,4 @@
-# Omarchy visual dotfiles
+# mein omi dots
 
 The `config/` directory mirrors `~/.config/`. It contains the Ghostty,
 Hyprland, Omarchy, tmux, Neovim, Zed, terminal and font configuration files.
